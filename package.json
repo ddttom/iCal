@@ -38,7 +38,7 @@
   "homepage": "https://github.com/ddttom/iCal#readme",
   "type": "commonjs",
   "dependencies": {
-    "body-parser": "^2.2.1",
+    "body-parser": "^2.2.2",
     "commander": "^14.0.2",
     "express": "^5.1.0",
     "ical.js": "^2.2.1",
